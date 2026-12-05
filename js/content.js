@@ -94,7 +94,7 @@
           opsi: ['Satu hari dan banyak gelas pada hari itu', 'Semua hari sekaligus', 'Hanya angka total'], kunci: 0,
           hint: ['Lihat baris pertama tabel.', 'Baris pertama: Senin dan 5.', 'Setiap baris memasangkan satu hari dengan satu angka.'],
           penjelasan: 'Setiap baris memasangkan satu kategori (hari) dengan nilainya. Karena itu tabel mudah dibaca.' },
-        { tipe: 'soal', fase: 3, judul: 'Coba bersama', verifikasi: true, // TODO-VERIFIKASI
+        { tipe: 'soal', fase: 3, judul: 'Coba bersama', verifikasi: false,
           teks: 'Toko koperasi mencatat penjualan pensil. Ketuk angka satu per satu untuk menjumlahkan. Berapa totalnya?',
           data: { jenis: 'tabel', judul: 'Penjualan Pensil', kolom: 'Hari', kolomNilai: 'Pensil', total: '?', seri: [
             { label: 'Senin', nilai: 6 }, { label: 'Selasa', nilai: 4 }, { label: 'Rabu', nilai: 7 }, { label: 'Kamis', nilai: 3 }] },
@@ -102,14 +102,14 @@
           umpan: { 19: 'Hampir! Coba jumlahkan lagi satu per satu: 6 + 4 = 10, lalu tambah 7.', 21: 'Hampir! Coba jumlahkan lagi satu per satu: 6 + 4 = 10, lalu tambah 7.' },
           hint: ['Jumlahkan dua angka dulu, lalu tambah angka berikutnya.', '6 + 4 = 10. Lalu 10 + 7 = ...', '10 + 7 = 17. Tinggal tambah 3.'],
           penjelasan: '6 + 4 = 10; 10 + 7 = 17; 17 + 3 = 20. Totalnya 20 pensil.' },
-        { tipe: 'soal', fase: 3, judul: 'Coba sendiri', verifikasi: true, // TODO-VERIFIKASI
+        { tipe: 'soal', fase: 3, judul: 'Coba sendiri', verifikasi: false,
           teks: 'Berapa total buku yang dipinjam selama 5 hari?',
           data: { jenis: 'tabel', judul: 'Peminjaman Buku Perpustakaan', kolom: 'Hari', kolomNilai: 'Buku', seri: [
             { label: 'Senin', nilai: 7 }, { label: 'Selasa', nilai: 9 }, { label: 'Rabu', nilai: 5 }, { label: 'Kamis', nilai: 8 }, { label: 'Jumat', nilai: 6 }] },
           jawab: 'angka', kunci: 35, chips: true,
           hint: ['Jumlahkan bertahap, jangan sekaligus.', '7 + 9 = 16. Lalu 16 + 5 = 21.', '21 + 8 = 29. Tinggal tambah 6.'],
           penjelasan: '7 + 9 = 16; 16 + 5 = 21; 21 + 8 = 29; 29 + 6 = 35.' },
-        { tipe: 'soal', fase: 3, judul: 'Coba sendiri', verifikasi: true, // TODO-VERIFIKASI
+        { tipe: 'soal', fase: 3, judul: 'Coba sendiri', verifikasi: false,
           teks: 'Masih dari tabel peminjaman buku. Berapa selisih buku pada hari paling banyak dan hari paling sedikit?',
           data: { jenis: 'tabel', judul: 'Peminjaman Buku Perpustakaan', kolom: 'Hari', kolomNilai: 'Buku', seri: [
             { label: 'Senin', nilai: 7 }, { label: 'Selasa', nilai: 9 }, { label: 'Rabu', nilai: 5 }, { label: 'Kamis', nilai: 8 }, { label: 'Jumat', nilai: 6 }] },
@@ -137,13 +137,13 @@
             { nama: 'Sumbu', arti: 'Garis acuan pada diagram: sumbu mendatar (kategori) dan sumbu tegak (nilai).' },
             { nama: 'Frekuensi', arti: 'Banyaknya data atau kejadian, misalnya banyak peminat.' },
             { nama: 'Diagram batang', arti: 'Diagram dengan batang-batang untuk membandingkan nilai antar kategori.' }] },
-        { tipe: 'soal', fase: 2, judul: 'Temukan polanya', verifikasi: true, // TODO-VERIFIKASI
+        { tipe: 'soal', fase: 2, judul: 'Temukan polanya', verifikasi: false,
           data: { jenis: 'batang', judul: 'Peminat Ekstrakurikuler', seri: [
             { label: 'Pramuka', nilai: 12 }, { label: 'Futsal', nilai: 15 }, { label: 'Tari', nilai: 8 }, { label: 'PMR', nilai: 10 }] },
           teks: 'Berapa selisih peminat Futsal dan Tari?', jawab: 'angka', kunci: 7,
           hint: ['Baca dulu nilai dua batang itu.', 'Futsal 15, Tari 8.', 'Selisih = yang besar dikurangi yang kecil.'],
           penjelasan: '15 − 8 = 7 peminat.' },
-        { tipe: 'soal', fase: 3, judul: 'Coba sendiri', verifikasi: true, // TODO-VERIFIKASI
+        { tipe: 'soal', fase: 3, judul: 'Coba sendiri', verifikasi: false,
           data: { jenis: 'batang', judul: 'Peminat Ekstrakurikuler', seri: [
             { label: 'Pramuka', nilai: 12 }, { label: 'Futsal', nilai: 15 }, { label: 'Tari', nilai: 8 }, { label: 'PMR', nilai: 10 }] },
           teks: 'Berapa total peminat keempat ekskul? Ketuk angkanya satu per satu.', jawab: 'angka', kunci: 45, chips: true,
@@ -185,21 +185,21 @@
           umpan: { 1: 'Lihat nilai awal dan nilai akhir. Mana yang lebih besar?', 2: 'Angkanya berbeda: 10 dan 15. Jadi tidak tetap.' },
           hint: ['Mulai berapa? Akhirnya berapa?', 'Awal 10, akhir 15.', '15 lebih besar dari 10.'],
           penjelasan: 'Awal 10, akhir 15. Karena 15 > 10, pengunjung bertambah (peningkatan) sebanyak 5.' },
-        { tipe: 'soal', fase: 3, judul: 'Coba bersama', verifikasi: true, // TODO-VERIFIKASI
+        { tipe: 'soal', fase: 3, judul: 'Coba bersama', verifikasi: false,
           data: { jenis: 'garis', judul: 'Tinggi Tanaman Kacang Hijau (cm)', penanda: true, seri: [
             { label: 'Hari 1', nilai: 2 }, { label: 'Hari 2', nilai: 4 }, { label: 'Hari 3', nilai: 7 }, { label: 'Hari 4', nilai: 9 }] },
           teks: 'Berapa cm pertambahan tinggi tanaman dari hari 1 sampai hari 4?', jawab: 'angka', kunci: 7,
           umpan: { 9: 'Itu tinggi akhirnya. Yang ditanya pertambahan: akhir dikurangi awal.', 2: 'Itu tinggi awalnya. Yang ditanya pertambahan: akhir dikurangi awal.' },
           hint: ['Pertambahan = nilai akhir − nilai awal.', 'Awal (hari 1) = 2 cm. Akhir (hari 4) = 9 cm.', '9 − 2 = ...'],
           penjelasan: 'Akhir 9 cm dikurangi awal 2 cm sama dengan 7 cm.' },
-        { tipe: 'soal', fase: 3, judul: 'Coba sendiri', verifikasi: true, // TODO-VERIFIKASI
+        { tipe: 'soal', fase: 3, judul: 'Coba sendiri', verifikasi: false,
           data: { jenis: 'garis', judul: 'Tinggi Tanaman Kacang Hijau (cm)', seri: [
             { label: 'Hari 1', nilai: 2 }, { label: 'Hari 2', nilai: 4 }, { label: 'Hari 3', nilai: 7 }, { label: 'Hari 4', nilai: 9 }] },
           teks: 'Di antara dua hari berurutan, kapan tanaman tumbuh paling banyak?', jawab: 'pilihan',
           opsi: ['Hari 1 ke hari 2', 'Hari 2 ke hari 3', 'Hari 3 ke hari 4'], kunci: 1,
           hint: ['Hitung pertambahan untuk setiap pasangan hari.', 'Hari 1→2: 4 − 2 = 2. Hari 2→3: 7 − 4 = 3.', 'Hari 3→4: 9 − 7 = 2. Mana yang paling besar?'],
           penjelasan: 'Pertambahannya 2, 3, dan 2 cm. Paling banyak dari hari 2 ke hari 3 (3 cm). Garisnya juga paling curam di bagian itu.' },
-        { tipe: 'soal', fase: 3, judul: 'Coba sendiri', verifikasi: true, // TODO-VERIFIKASI
+        { tipe: 'soal', fase: 3, judul: 'Coba sendiri', verifikasi: false,
           data: { jenis: 'garis', judul: 'Sampah Plastik di Kelas (kantong)', penanda: true, seri: [
             { label: 'Senin', nilai: 8 }, { label: 'Selasa', nilai: 6 }, { label: 'Rabu', nilai: 5 }, { label: 'Kamis', nilai: 3 }] },
           teks: 'Bagaimana perubahan sampah plastik dari Senin ke Kamis?', jawab: 'pilihan',
@@ -236,7 +236,7 @@
             'Persen jeruk = 10 dari 20 = 10/20 × 100% = 50%.',
             'Persen apel = 5/20 × 100% = 25%. Pisang juga 25%.',
             'Cek: 50% + 25% + 25% = 100%. Semua sektor harus berjumlah 100%.'] },
-        { tipe: 'soal', fase: 3, judul: 'Coba sendiri', verifikasi: true, // TODO-VERIFIKASI
+        { tipe: 'soal', fase: 3, judul: 'Coba sendiri', verifikasi: false,
           data: { jenis: 'lingkaran', judul: 'Penggunaan Uang Saku Raka', seri: [
             { label: 'Jajan', nilai: 50 }, { label: 'Tabungan', nilai: 30 }, { label: 'Ongkos', nilai: 20, tanya: true }] },
           teks: 'Jajan 50% dan tabungan 30%. Berapa persen uang saku Raka untuk ongkos?', jawab: 'angka', kunci: 20,
