@@ -2,7 +2,7 @@
 
 ## 1. Prinsip
 - **Sederhana & statis:** tanpa backend di MVP. Semua jalan di browser.
-- **Konten terpisah dari kode:** soal dan materi dalam file JSON/TS.
+- **Konten terpisah dari kode:** soal dan materi dalam file JSON/TS. 
 - **Mudah dipelajari pemula**, dokumentasi luas, hosting gratis.
 
 ## 2. Pilihan Teknologi
