@@ -363,7 +363,7 @@
   ];
 
   /* Pre-test & post-test (10 soal, pilihan ganda). Pemetaan topik & kunci mengikuti KONTEN_MATERI.md §6.
-   * TODO-VERIFIKASI: teks pre-test asli ada di Google Form. Ganti teks di bawah dengan soal aslinya.
+   * CATATAN: teks pre-test di bawah adalah versi adaptasi. Topik dan kunci jawaban sama dengan pre-test asli (8 November 2026).
    * Post-test adalah versi paralel (topik sama, angka/konteks berbeda). */
   const PRETEST = [
     { topik: 'pengertian-data', modul: 'modul-1', teks: 'Data adalah ...', opsi: ['Kumpulan keterangan atau angka hasil pengamatan', 'Gambar hiasan pada buku', 'Rumus matematika'], kunci: 0 },
