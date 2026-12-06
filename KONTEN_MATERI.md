@@ -117,8 +117,8 @@ Konteks: Jumlah pengunjung minggu 1 = 10, minggu 2 = 15.
 | Tujuan diagram keliru | "Diagram dibuat agar data lebih mudah dibaca dan dipahami." |
 
 ## 10. Daftar Pekerjaan Konten
-- [ ] Salin teks 10 soal pre-test dari Google Form
-- [ ] Buat 10 soal post-test paralel
+- [x] Salin teks 10 soal pre-test dari Google Form
+- [x] Buat 10 soal post-test paralel
 - [ ] Tulis 7 modul (kartu, contoh, latihan)
 - [ ] Tulis ±12 soal literasi 4 tahap
 - [ ] Tulis hint 3 tingkat dan penjelasan semua soal

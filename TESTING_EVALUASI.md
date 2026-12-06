@@ -53,11 +53,11 @@ Pre-test (sudah ada, 8 Nov 2026) → pakai aplikasi → post-test → kuesioner 
 ### B2. Instrumen
 | Instrumen | Isi | Kapan |
 |---|---|---|
-| Pre-test | 10 soal diagnostik | Sebelum (selesai) |
-| Post-test | 10 soal paralel | Sesudah |
-| Skala usaha mental (Paas, 1–9) | "Seberapa besar usaha mentalmu?" | Setiap akhir modul |
-| Kuesioner kegunaan | 8–10 pernyataan skala 1–5 | Sesudah |
-| Wawancara | 5–8 pertanyaan terbuka | Sesudah (dan sebelum desain konten untuk konfirmasi) |
+| Pre-test | 10 soal diagnostik | Sebelum (selesai, 8 Nov 2026) |
+| Post-test | 10 soal paralel (topik sama, angka dan konteks beda) | Sesudah |
+| Kuesioner Cognitive Load | 10 butir, skala Paas 1-9 (extraneous 1-3, intrinsic 4-6, germane 7-10) | Setiap akhir pertemuan |
+| Kuesioner kegunaan | 10 pernyataan skala 1-5 (lihat B2a) | Sesudah |
+| Wawancara | 8 pertanyaan terbuka (lihat B2b) | Sesudah |
 | Log aplikasi | waktu, hint, percobaan per soal | Otomatis |
 
 ### B3. Kuesioner Kegunaan (draf, skala 1 = sangat tidak setuju … 5 = sangat setuju)
@@ -118,3 +118,34 @@ Beberapa hal pada laporan pre-test perlu dirapikan sebelum dipakai sebagai dasar
 - Kolom "Kelas" siswa berbeda (8 dan 7) padahal materi Kelas VIII; jelaskan atau perbaiki kriteria sampel.
 - Bagian G (dokumentasi) memuat tangkapan layar pertemuan daring dengan nama peserta; samarkan bila dipublikasikan.
 - Ketuntasan (skor 70) belum dikaitkan dengan KKM/kriteria; tambahkan bila diminta dosen.
+
+
+### B2a. Kuesioner Kegunaan (skala 1-5)
+1. Aplikasi ini mudah dipakai.
+2. Petunjuk di aplikasi mudah dipahami.
+3. Penjelasan materi di aplikasi jelas.
+4. Diagram dan tabel di aplikasi mudah dibaca.
+5. Petunjuk (hint) membantu saya menjawab soal.
+6. Soal cerita bertahap (4 tahap) membantu saya memahami soal.
+7. Tampilan aplikasi nyaman dilihat di HP saya.
+8. Saya tidak merasa bingung saat berpindah antar halaman.
+9. Saya merasa lebih paham membaca data setelah memakai aplikasi ini.
+10. Saya mau memakai aplikasi ini lagi untuk belajar.
+
+### B2b. Pertanyaan Wawancara
+1. Bagian mana dari aplikasi yang paling membantu kamu? Kenapa?
+2. Bagian mana yang paling membingungkan atau sulit?
+3. Bagaimana pendapatmu tentang petunjuk (hint) bertahap?
+4. Bagaimana pendapatmu tentang soal cerita dengan 4 tahap?
+5. Apakah ada tampilan atau tulisan yang sulit dibaca di HP?
+6. Apa yang berubah dalam caramu membaca diagram, sebelum dan sesudah memakai aplikasi?
+7. Apa yang perlu ditambah atau diperbaiki?
+8. Apakah kamu akan menyarankan aplikasi ini ke temanmu? Kenapa?
+
+### B2c. Catatan dan Keterbatasan
+- Data dasar (baseline) cognitive load: Pertemuan 1 dan 2 (8 dan 11 Nov 2026), materi Peluang, tanpa aplikasi. Skala mengikuti template dosen.
+- Siswa ditulis dengan kode S-01 dan S-02 di laporan.
+- Hanya 2 siswa, jadi hasilnya deskriptif (studi kasus), tanpa uji statistik.
+- Materi baseline (Peluang) berbeda dengan materi aplikasi (Data dan Diagram).
+- Soal tes banyak yang berupa ingatan definisi, sehingga ada kemungkinan efek langit-langit.
+- Kunci jawaban pre-test dan post-test berpola sama.
